@@ -1,0 +1,10 @@
+{
+  "name": "post-acute-care-data",
+  "version": "1.0.0",
+  "description": "Facility-level CMS data on US nursing homes, home health agencies and hospices: star ratings, inspections, fines, staffing, quality and Medicare spending.",
+  "mcpServers": {
+    "post-acute-care-data": {
+      "httpUrl": "https://care.ghostreports.com/mcp"
+    }
+  }
+}

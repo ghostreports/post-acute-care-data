@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ghostreports/post-acute-care-data",
+  "title": "Nursing Home, Home Health and Hospice Data by Ghost Reports",
+  "description": "CMS data on US nursing homes, home health agencies and hospices: ratings, inspections, staffing",
+  "version": "1.0.0",
+  "websiteUrl": "https://care.ghostreports.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://care.ghostreports.com/mcp"
+    }
+  ]
+}
